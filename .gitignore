@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+
+# Environments
+.env
+.venv/
+venv/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Streamlit
+.streamlit/secrets.toml
+# Optional: silence onboarding by not tracking local config changes
+# .streamlit/config.toml
+
+# Notebooks
+.ipynb_checkpoints/
+
+# Data
+data/*.parquet
+data/*.feather
+data/*.json
+# Keep the sample CSV but ignore other CSVs
+data/*.csv
+!data/sample_customers.csv
+
+# Artifacts
+*.log
+**/dist/
+**/build/
